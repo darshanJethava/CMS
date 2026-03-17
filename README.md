@@ -120,3 +120,4 @@ No additional environment setup is required — the base URL is configured in `l
 
 This project was built as part of a **6th Semester practical submission** for the subject *Mobile Application Development*.
 All code was written and debugged manually. Third-party packages are limited to essential utilities (HTTP client, local storage, date formatting).
+=======
