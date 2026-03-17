@@ -1,0 +1,25 @@
+name: clinicmanagement
+description: "Clinic Queue Management System — role-based Flutter app for patients, doctors, receptionists, and admins. Supports appointment booking, live queue tracking, prescriptions, and medical reports."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  dio: ^5.7.0
+  shared_preferences: ^2.3.3
+  provider: ^6.1.2
+  intl: ^0.20.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
